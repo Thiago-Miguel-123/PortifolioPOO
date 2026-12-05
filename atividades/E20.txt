@@ -1,0 +1,25 @@
+#Atividade 20: Cargos e Bônus Salariais: Crie uma classe base Cargo com o método calcular_bonus(). Crie
+#subclasses Desenvolvedor e Gerente que implementem o cálculo de bônus de formas distintas baseadas
+#no salário base
+
+class Position:
+    def __init__(self,salary:float):
+        self.salary = salary
+
+    def calc_bonus(self):
+        pass
+
+class Developer(Position):
+    def __init__(self,salary:float):
+        super().__init__(salary)
+
+    def calc_bonus(self):
+        return salary + (salary * 0.5)
+
+class Maneger(Position):
+    def __init__(self,salary:float):
+        super().__init__(salary)
+
+    def calc_bonus(self):
+        return salary * 0.1
+        

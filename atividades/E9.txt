@@ -1,0 +1,13 @@
+#Atividade 9: Reajuste Salarial de Funcionários: Crie um objeto da classe Funcionario. Imprima seus dados
+#iniciais, chame o método de promoção para atualizar seu cargo e salário, e exiba os novos dados
+#atualizados
+
+from E4 import Employee
+
+john = Employee("john", "Cashier", 1500)
+
+print(john.name,john.position,john.salary)
+
+john.promote(newPosition="Manager",newSalary=2200)
+
+print(john.name,john.position,john.salary)

@@ -1,0 +1,50 @@
+class Carro:
+    def __init__(self, marca:str, modelo:str,ano:int, cor:str,estado:int):
+        self.marca = marca
+        self.modelo = modelo
+        self.ano = ano
+        self.cor = cor
+        self.estado = estado  #1 = novo, 2 = usado, 3 = quebrado
+
+
+class Pessoa:
+    def __init__(self, nome:str, idade:int, cpf:str, endereco:str, telefone:str,email:str):
+        self.nome = nome
+        self.idade = idade
+        self.cpf = cpf
+        self.endereco = endereco
+        self.telefone = telefone
+        self.email = email
+
+class Cliente(Pessoa):
+    def __init__(self,nome:str, idade:int, cpf:str, endereco:str, telefone:str,email:str,preferencia:str):
+        super().__init__(nome, idade, cpf, endereco, telefone, email)
+        self.preferencia = preferencia
+
+class Funcionario(Pessoa):
+    def __init__(self,nome:str, idade:int, cpf:str, endereco:str, telefone:str,email:str,cargo:str,salario:float):
+        super().__init__(nome, idade, cpf, endereco, telefone, email)
+        self.salario = salario
+        self.cargo = cargo
+
+
+corsa1 = Carro("corsa","foda",1543,"rosa",3)
+corsa2= Carro("corsa","foda",1543,"rosa",3)
+corsa3 = Carro("corsa","foda",1543,"rosa",3)
+corsa4 = Carro("corsa","foda",1543,"rosa",3)
+
+print(corsa1.marca)
+print(corsa1.modelo)
+print(corsa1.ano)
+print(corsa1.cor)
+
+
+joaopaapao = Funcionario("jaoposacoa", 67,"67", "marte", 123, "destruir","assassino de araras",13.45)
+print(joaopaapao.nome)
+print(joaopaapao.idade)
+print(joaopaapao.cpf)
+print(joaopaapao.endereco)
+print(joaopaapao.telefone)
+print(joaopaapao.email)
+print(joaopaapao.salario)
+print(joaopaapao.cargo)

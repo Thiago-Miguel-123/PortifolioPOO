@@ -1,0 +1,16 @@
+#Atividade 14: Contas Bancárias (ContaBancaria e ContaPoupanca): Desenvolva uma classe base
+#ContaBancaria com titular e saldo. Crie uma classe filha ContaPoupanca que adicione o atributo
+#taxa_rendimento e um método para aplicar o rendimento ao saldo atual.
+
+class BankAccount:
+    def __init__(self,holder:str,balance:float):
+        self.holder = holder
+        self.balance = balance
+
+class savingsAccount(BankAccount):
+    def __init__(self,holder:str,balance:float, returnRate:float):
+        super().__init__(holder,balance)
+        self.returnRate = returnRate
+
+    def addReturn(self):
+        self.balance += (self.returnRate * self.balance)

@@ -1,0 +1,25 @@
+#Atividade 19: Instrumentos Musicais: Desenvolva uma classe base Instrumento e classes filhas Violao e
+#Bateria, sobrescrevendo o método tocar() de forma específica para cada instrumento musical.
+
+class instrument:
+    def __init__(self,name:str,year:int):
+        self.name = name
+        self.year = year
+
+    def play(self):
+        print("you shouldn't be here buddy")
+
+
+class guitar(instrument):
+    def __init__(self,name:str,year:int):
+        super().__init__(name,year)
+
+    def play(self):
+        print("free bird solo idk")
+
+class drums(instrument):
+    def __init__(self,name:str,year:int):
+        super().__init__(name,year)
+
+    def play(self):
+        print("batum")

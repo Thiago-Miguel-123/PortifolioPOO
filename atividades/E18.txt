@@ -1,0 +1,21 @@
+#Atividade 18: Cálculo de Frete: Crie classes FreteSedex e FreteTransportadora, ambas implementando o
+#método calcular_preco(peso). Demonstre como o cálculo varia conforme a classe injetada.
+import math
+
+
+class freteFedex:
+    def __init__(self,valorBase:float,pesokg:foat):
+        self.valorBase = valorBase
+        self.pesoKg = pesokg
+        self.preco = self.calcular_preco(pesokg)
+
+    def calcular_preco(self,peso):
+        return self.valorBase * math.floor(peso)
+
+class freteTransportadora:
+    def __init__(self,valorBase:float,pesokg:float):
+        self.valorBase = valorBase
+        self.pesoKg = pesokg
+
+    def calcular_preco(self,peso):
+        return self.valorBase * math.ceil(peso)

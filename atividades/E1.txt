@@ -1,0 +1,12 @@
+#Atividade 1: Classe Email: Desenvolva uma classe chamada Email que possua os atributos remetente,
+#destinatario e assunto. Crie um método chamado enviar que retorne uma mensagem simulando o envio
+#do e-mail formatada.
+
+class Email:
+    def __init__(self, sender:str, recipient:str, subject:str):
+        self.sender = sender
+        self.recipient = recipient
+        self.subject = subject
+
+    def send(self):
+        print(f"To:{self.sender}\n\n{self.subject}\n\nFrom:{self.recipient}")

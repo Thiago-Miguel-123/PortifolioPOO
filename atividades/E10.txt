@@ -1,0 +1,9 @@
+#Atividade 10: Fluxo de Empréstimo de Livros: Instancie um objeto LivroBiblioteca. Tente realizar o
+#empréstimo duas vezes consecutivas e observe no console do PyCharm a validação do atributo booleano
+#de disponibilidade.
+
+from E5 import LibraryBook
+
+bingas = LibraryBook("Bingas","bingasman")
+bingas.borrow()
+bingas.borrow()

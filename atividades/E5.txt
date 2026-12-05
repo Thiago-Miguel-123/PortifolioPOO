@@ -1,0 +1,18 @@
+#Atividade 5: Classe LivroBiblioteca: Crie uma classe LivroBiblioteca com os atributos titulo, autor e
+#disponivel (booleano, iniciado como True). Adicione um método emprestar que altere a disponibilidade
+#para False se o livro estiver livre, ou avise caso já esteja emprestado.
+
+class LibraryBook:
+    def __init__(self,title:str,author:str):
+        self.title = title
+        self.author = author
+        self.available = True
+
+    def borrow(self):
+        if self.available:
+            self.available = False
+            print(f"borrowed {self.title}")
+        else:
+            print(f"not available")
+
+

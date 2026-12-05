@@ -1,0 +1,14 @@
+#Atividade 4: Classe Funcionario: Desenvolva uma classe Funcionario com os atributos nome, cargo e
+#salario. Crie um método chamado promover que receba um novo cargo e um novo salário, atualizando os
+#atributos do objeto.
+
+class Employee:
+    def __init__(self, name:str, position:str, salary:float):
+        self.name = name
+        self.position = position
+        self.salary = salary
+
+    def promote(self,newPosition:str,newSalary:float):
+        self.position = newPosition
+        self.salary = newSalary
+

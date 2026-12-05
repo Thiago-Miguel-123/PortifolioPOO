@@ -1,0 +1,11 @@
+#Atividade 6: Instanciando E-mails: Instancie dois objetos diferentes da classe Email. Preencha dados
+#distintos para cada um, invoque o método enviar e imprima os resultados no console do PyCharm.
+
+from E1 import Email
+
+email1 = Email("john", "mark", "Update on project")
+email2 = Email("mark", "john", "pls Kys")
+
+email1.send()
+email2.send()
+

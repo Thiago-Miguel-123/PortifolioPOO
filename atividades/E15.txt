@@ -1,0 +1,19 @@
+#Atividade 15: Pets e Gatos (Animal e Gato): Crie uma classe base Animal com nome e idade. Crie uma
+#classe filha Gato que herde de Animal, adicione o atributo raca e sobrescreva o método de emissão de
+#som para 'Miau!'.
+
+class animal:
+    def __init__(self,name:str,age:float):
+        self.name = name
+        self.age = age
+
+    def speak(self):
+        pass
+
+class cat(animal):
+    def __init__(self,name:str,age:float,race:int):
+        super().__init__(name,age)
+        self.race = race
+
+    def speak(self):
+        print("meow")

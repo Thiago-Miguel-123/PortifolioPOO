@@ -1,0 +1,13 @@
+#Atividade 7: Gerenciando Estoque de Produtos: Crie três instâncias da classe Produto com preços e
+#estoques variados. Calcule e exiba o valor total em estoque para cada um utilizando o método criado na
+#classe.
+
+from E2 import Product
+
+ultraEpicPC = Product("PC", 4350.90,2)
+superLamelamethingidk = Product("book", 0.01,9)
+bingas = Product("bingas", 999999,1)
+
+print(ultraEpicPC.totalValueOnStock())
+print(superLamelamethingidk.totalValueOnStock())
+print(bingas.totalValueOnStock())

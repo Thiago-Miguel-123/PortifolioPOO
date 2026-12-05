@@ -1,0 +1,14 @@
+#Atividade 13: Eletrodomésticos (Eletrodomestico e Microondas): Crie uma classe base Eletrodomestico
+#com voltagem e preco. Crie uma classe filha Microondas que herde de Eletrodomestico, adicionando o
+#atributo potencia_watts e um método de funcionamento.
+
+class eletrodomestic:
+    def __init__(self,voltage:int,price:float):
+        self.voltage = voltage
+        self.price = price
+
+class microwave(eletrodomestic):
+    def __init__(self,voltage:int,price:float,watt_potency:float,operation_method:int):
+        super().__init__(voltage,price)
+        self.watt_potency = watt_potency
+        self.operation_method = operation_method

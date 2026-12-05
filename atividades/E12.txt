@@ -1,0 +1,17 @@
+#Atividade 12: Frota de Veículos (Veiculo e Caminhao): Implemente uma classe base Veiculo com marca
+#e ano. Crie uma classe filha Caminhao que herde de Veiculo, adicione o atributo
+#capacidade_carga_toneladas e um método descritivo.
+
+class Vehicle:
+    def __init__(self, brand:str, model:str, year:int):
+        self.brand = brand
+        self.model = model
+        self.year = year
+
+class Truck(Vehicle):
+    def __init__(self, brand:str, model:str, year:int,carry_capacity_tons:int):
+        super().__init__(self, brand, model, year)
+        self.carry_capacity_tons = carry_capacity_tons
+
+    def info(self):
+        print(f"brand: {self.brand}\nmodel: {self.model}\nyear: {self.year}\ncarry capacity in tons: {self.carry_capacity_tons}")

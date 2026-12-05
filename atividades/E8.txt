@@ -1,0 +1,11 @@
+#Atividade 8: Comparando Smartphones: Instancie dois objetos Smartphone diferentes. Simule o
+#carregamento de ambos com tempos diferentes e imprima as especificações de cada instância no console.
+
+from E3 import Smartphone
+
+phone = Smartphone("coolphone", "ultraepic33",2)
+phone2 = Smartphone("lamephone", "ultralame3",1000)
+
+print(f"{phone.charge(10)} at {phone.batteryCapacity} capacity")
+print(f"{phone2.charge(10)} at {phone2.batteryCapacity} capacity")
+

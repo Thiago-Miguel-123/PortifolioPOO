@@ -1,0 +1,13 @@
+#Atividade 3: Classe Smartphone: Crie uma classe Smartphone com os atributos marca, modelo e
+#capacidade_bateria. Adicione um método carregar que receba uma quantidade de minutos e exiba uma
+#mensagem informando que o celular está carregando.
+
+class Smartphone:
+    def __init__(self, brand:str,model:str,batteryCapacity:int):
+        self.brand = brand
+        self.model = model
+        self.batteryCapacity = batteryCapacity
+
+    def charge(self, minutes:int):
+        return f"charging for {minutes} minutes"
+

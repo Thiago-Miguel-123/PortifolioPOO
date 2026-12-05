@@ -1,0 +1,32 @@
+#Atividade 16: Sistema de Notificações: Crie uma classe base Notificacao com o método enviar(). Crie duas
+#classes filhas (NotificacaoEmail e NotificacaoSMS) que sobrescrevam o método enviar() com mensagens
+#específicas para cada canal.
+
+class notification:
+    def __init__(self,urgency:str,message:str):
+        self.urgency = urgency
+        self.message = message
+
+    def send(self):
+        pass
+
+class notificationEmail(notification):
+    def __init__(self,urgency:str,message:str):
+        super().__init__(urgency,message)
+
+    def send(self,recipient):
+        if self.urgency == 'normal':
+            print(f"from: system\n\n{self.message}\n\nto {recipient}")
+        elif self.urgency == 'alert':
+            print(f"from: system\n\nUrgent matter:{self.message.upper()}\n\nto {recipient}")
+
+
+class notificationSMS(notification):
+    def __init__(self,urgency:str,message:str):
+        super().__init__(urgency,message)
+
+    def send(self):
+        if self.urgency == 'normal':
+            print(self.message)
+        elif self.urgency == 'alert':
+            print(f"URGENT!!!\n{self.message.upper()}")

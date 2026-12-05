@@ -1,0 +1,27 @@
+#Atividade 17: Impressão de Documentos: Implemente classes DocumentoPDF e DocumentoWord, ambas
+#contendo o método imprimir(). Crie uma função externa que aceite qualquer documento e acione sua
+#impressão polimorficamente.
+
+class documentPDF:
+    def __init__(self,title:str,content:str):
+        self.title = title
+        self.content = content
+
+    def printDoc(self):
+        print(self.title)
+        print(self.content)
+        print(f"type: PDF")
+
+class documentWord:
+    def __init__(self,title:str,content:str):
+        self.title = title
+        self.content = content
+
+    def printDoc(self):
+        print(self.title)
+        print(self.content)
+        print(f"type: Word")
+
+def printDocument(doc:object):
+    doc.printDoc()
+
